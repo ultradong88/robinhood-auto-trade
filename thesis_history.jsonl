@@ -753,3 +753,16 @@
 {"date": "2026-11-27", "timestamp": "16:34:15", "symbol": "AAPL", "direction": "long", "conviction": "medium"}
 {"date": "2026-11-27", "timestamp": "16:34:15", "symbol": "SPCX", "direction": "avoid", "conviction": "medium"}
 {"date": "2026-11-27", "timestamp": "16:34:15", "symbol": "DV", "direction": "avoid", "conviction": "medium"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "AAPL", "direction": "long", "conviction": "medium"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "COST", "direction": "long", "conviction": "medium"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "LIN", "direction": "long", "conviction": "low"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "LLY", "direction": "long", "conviction": "medium"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "V", "direction": "long", "conviction": "low"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "APP", "direction": "long", "conviction": "medium"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "SMMT", "direction": "avoid", "conviction": "medium"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "PNFP", "direction": "avoid", "conviction": "low"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "SKHY", "direction": "avoid", "conviction": "low"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "PG", "direction": "long", "conviction": "low"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "HD", "direction": "long", "conviction": "low"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "SO", "direction": "long", "conviction": "medium"}
+{"date": "2026-11-30", "timestamp": "16:33:25", "symbol": "TSLA", "direction": "avoid", "conviction": "low"}
