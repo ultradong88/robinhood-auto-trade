@@ -1,38 +1,30 @@
-# 2026-12-14
+# 2026-12-15
 
-Mode: **live** (dry-run cycle count 10 of 10 required, so the live-order gate was open). This was a Monday run on Phase A proposals dated 2026-12-11 (Friday). Three live orders were reviewed and placed, and all three filled.
+Mode: **live** (dry-run cycle count 10 of 10 required, so the live-order gate was open). This was a Tuesday run on Phase A proposals dated 2026-12-14. Nothing triggered and no candidate cleared sizing, so **no orders were reviewed or placed**.
 
 ## Loss-limit check
-- Realized today: -$4.51 (-0.59%). Realized this week: -$4.51 (-0.59% of $761.44 starting capital). Both figures include this cycle's COST and LIN stop-loss sells.
+- Realized today: $0.00. Realized this week: -$4.51 (-0.59% of $761.44 starting capital).
 - Within both limits (5% daily / 10% weekly), so entries were **not halted**.
 
 ## Held positions: stop-loss / take-profit / trim
 | Symbol | Gain vs avg cost | Stop % used | Result |
 |---|---|---|---|
-| MRVL | +4.79% | n/a (gain) | holding, no tier fired |
-| AAPL | -2.36% | 5% (min clamp) | holding, no trigger |
-| COST | -5.04% | 5% (min clamp) | **stop-loss triggered, full position sold** |
-| LIN | -5.11% | 5% (min clamp) | **stop-loss triggered, full position sold** |
-| LLY | -4.14% | 5% (min clamp) | holding, no trigger |
-| V | +1.30% | n/a (gain) | holding, no tier fired |
+| MRVL | +1.21% | n/a (gain) | holding, no tier fired |
+| AAPL | -4.06% | 5% (min clamp) | holding, no trigger |
+| LLY | -4.49% | 5% (min clamp) | holding, no trigger (closest to its stop) |
+| V | +0.75% | n/a (gain) | holding, no tier fired |
+| HD | -1.97% | 5% (min clamp) | holding, no trigger |
 
-No take-profit tiers fired and no conviction trim triggered.
+No take-profit tiers fired. No conviction trim triggered. HD is now 97% over its low-conviction target ($60.14 vs $30.49) because its effective conviction dropped from medium to low. That counts as cycle 1 of the 3 needed before a trim fires.
 
 ## Candidates
-- The Monday weekend-news search found nothing material against any thesis.
-- **HD (new entry)**: approved and sized at $61.35 (medium conviction). It took the one slot that the COST and LIN exits opened.
-- **PG (new entry)**: passed every gate but was rejected because HD, which ranked higher, filled the last slot.
-- **APP (new entry)**: rejected because the price is 13.75% above its 20-day average, over the 10% ceiling.
-- **SHOP (new entry)**: rejected by the thesis-stability gate (only 1 of 2 required cycles).
-- **MRVL top-up**: rejected on three counts: the price gapped 6.0% above the thesis price, there was a wash-sale loss on 2026-11-16, and the re-entry lock is still active (6 of 10 days, price above the 151.73 trim price).
+- **PG (new entry)**: skipped because there were no open slots (5 of 5 positions held).
+- **MRVL top-up**: rejected on three counts: the price gapped 3.93% above the thesis price ($147.51 to $153.31), there was a wash-sale loss on 2026-11-16, and the re-entry lock is still active (7 of 10 days, price above the $151.73 trim price).
 - **V top-up**: rejected by the wash-sale guard (loss sale on 2026-11-23).
-- **LLY top-up**: headroom of $1.90 is below the $10.23 minimum, so no order.
-- **AAPL top-up**: headroom of $0.25 is below the $5.00 minimum, so no order.
-- **COST and LIN**: no same-cycle top-up because their stop-losses fired.
-- Avoided by Phase A: BTSG, TEVA, HZN, SKHY, MCD, ANT, SPCX.
+- **LLY top-up**: headroom of $1.51 is below the $10.16 minimum, so no order.
+- **AAPL top-up**: headroom of $0.60 is below the $5.00 minimum, so no order.
+- **HD top-up**: already above its target size, so no top-up.
+- Avoided by Phase A: ANT, APP, MCD, SKHY.
 
-## Orders placed (live, all filled)
-- **SELL COST**: 0.072517 sh at $1034.38 (about $75.01; realized -$3.88). Stop-loss.
-- **SELL LIN**: 0.023831 sh at $502.95 (about $11.99; realized -$0.63). Stop-loss.
-- **BUY HD**: $61.35 (0.177548 sh at $345.54). New entry.
-- No wash-sale flag on either sell: no linked account still holds COST or LIN.
+## Orders placed
+- None.
