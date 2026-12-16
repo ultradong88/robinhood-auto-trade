@@ -1,30 +1,32 @@
-# 2026-12-15
+# 2026-12-16
 
-Mode: **live** (dry-run cycle count 10 of 10 required, so the live-order gate was open). This was a Tuesday run on Phase A proposals dated 2026-12-14. Nothing triggered and no candidate cleared sizing, so **no orders were reviewed or placed**.
+Mode: **live** (the dry-run cycle count is 10 and 10 are required, so the live-order gate was open). Wednesday run on Phase A proposals dated 2026-12-15. **Three stop-losses triggered: AAPL, LLY and HD were sold in full.** No buys were made.
 
 ## Loss-limit check
-- Realized today: $0.00. Realized this week: -$4.51 (-0.59% of $761.44 starting capital).
-- Within both limits (5% daily / 10% weekly), so entries were **not halted**.
+- Realized today: -$12.21 (-1.60% of the $761.44 starting capital). Realized this week: -$16.72 (-2.20%).
+- Both are within the limits (5% daily, 10% weekly), so entries were **not halted**.
 
 ## Held positions: stop-loss / take-profit / trim
 | Symbol | Gain vs avg cost | Stop % used | Result |
 |---|---|---|---|
-| MRVL | +1.21% | n/a (gain) | holding, no tier fired |
-| AAPL | -4.06% | 5% (min clamp) | holding, no trigger |
-| LLY | -4.49% | 5% (min clamp) | holding, no trigger (closest to its stop) |
-| V | +0.75% | n/a (gain) | holding, no tier fired |
-| HD | -1.97% | 5% (min clamp) | holding, no trigger |
+| MRVL | +4.78% | n/a (gain) | holding, no tier fired |
+| AAPL | -6.35% | 5% (min clamp) | **stop-loss triggered, sold in full** |
+| LLY | -6.84% | 5% (min clamp) | **stop-loss triggered, sold in full** |
+| V | -2.09% | 5% (min clamp) | holding, no trigger |
+| HD | -5.06% | 5% (min clamp) | **stop-loss triggered, sold in full** |
 
-No take-profit tiers fired. No conviction trim triggered. HD is now 97% over its low-conviction target ($60.14 vs $30.49) because its effective conviction dropped from medium to low. That counts as cycle 1 of the 3 needed before a trim fires.
+No take-profit tier fired and no conviction trim triggered. HD was 93% over its low-conviction target, its 2nd of the 3 cycles needed for a trim, but the stop-loss exited it first.
 
 ## Candidates
-- **PG (new entry)**: skipped because there were no open slots (5 of 5 positions held).
-- **MRVL top-up**: rejected on three counts: the price gapped 3.93% above the thesis price ($147.51 to $153.31), there was a wash-sale loss on 2026-11-16, and the re-entry lock is still active (7 of 10 days, price above the $151.73 trim price).
+- **RLAY (new entry, medium)**: rejected by the thesis-stability gate. It has only 1 of the 2 consecutive cycles required.
+- **MRVL top-up**: rejected on three counts. The price gapped 7.26% above the thesis price ($147.51 to $158.22). A loss sale on 2026-11-16 is inside the wash-sale window. The re-entry lock is still active (8 of 10 days, and the price is above the $151.73 trim price).
 - **V top-up**: rejected by the wash-sale guard (loss sale on 2026-11-23).
-- **LLY top-up**: headroom of $1.51 is below the $10.16 minimum, so no order.
-- **AAPL top-up**: headroom of $0.60 is below the $5.00 minimum, so no order.
-- **HD top-up**: already above its target size, so no top-up.
-- Avoided by Phase A: ANT, APP, MCD, SKHY.
+- **AAPL, LLY, HD top-ups**: not eligible, because their stop-loss fired this cycle.
+- Avoided by Phase A: ANT, APP, MCD, RYTM, ERAS.
 
 ## Orders placed
-- None.
+- **SELL AAPL**: 0.08998 sh at $323.52, about $29.11 (stop-loss, filled, realized about -$2.04).
+- **SELL LLY**: 0.073753 sh at $1,324.65, about $97.70 (stop-loss, filled, realized about -$7.08).
+- **SELL HD**: 0.177548 sh at $328.135, about $58.26 (stop-loss, filled, realized about -$3.09).
+
+After the sells: account value $503.65, cash $458.50. The 2 open positions are MRVL and V.
