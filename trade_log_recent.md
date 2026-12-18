@@ -1,28 +1,22 @@
-# 2026-12-17
+# 2026-12-18
 
-Mode: **live**. The dry-run cycle count is 10 and 10 are required, so the live-order gate was open. This Thursday run used the Phase A proposals dated 2026-12-16. **No stop-loss, take-profit or trim triggered, and every buy candidate was blocked by a mechanical gate. No orders were placed.**
+**Mode:** live (dry-run cycle count 10 of 10 required, so the live gate is open). Candidates come from Phase A's 2026-12-17 proposals.
 
 ## Loss-limit check
-- Realized today: $0.00 (0.00%). Realized this week: -$16.72 (-2.20% of the $761.44 starting capital).
-- Both are within the limits (5% daily, 10% weekly), so entries were **not halted**.
+- Realized P&L today: +$1.16 (+0.15%). This week: −$15.56 (−2.04%). Both are within the limits (5% daily, 10% weekly), so new entries are not halted.
 
-## Held positions: stop-loss / take-profit / trim
-| Symbol | Gain vs avg cost | Stop % used | Result |
-|---|---|---|---|
-| MRVL | +9.84% ($151.15 → $166.02) | n/a (in a gain) | Holding. No take-profit tier reached (first is +15%). 13.8% overweight vs the $30.33 target, under the 25% trim trigger. |
-| V | -1.24% ($423.88 → $418.61) | 5.0% (20-day stdev 1.48%) | Holding. No trigger. |
+## Held positions
+- **MRVL**: up +15.01% vs. average cost $151.15 (last $173.835). No stop-loss applies because the position is at a gain. **The first take-profit tier (+15%) fired**, so 25% of the position was sold (0.051967 shares). The conviction-trim check also ran: the position is 18.7% overweight at low conviction, under the 25% trigger, so no trim.
+- **V**: up +0.23% vs. average cost $423.88. No stop-loss applies because the position is at a gain. No take-profit tier fired. The position is underweight its target.
 
 ## Candidates
-- **ALKS** (new, medium): rejected because the thesis-stability gate has only 1 of the 2 required cycles.
-- **ORKA** (new, low): rejected because the thesis-stability gate has only 1 of the 2 required cycles.
-- **MRVL** (top-up, low): rejected on three counts:
-  - the price gapped 4.41% above the thesis price, over the 3% limit;
-  - the price is 13.9% above its 20-day average, over the 10% limit;
-  - the sell re-entry lock is still on (sold at $151.73 on Dec 4, 9 of 10 trading days elapsed).
-- **V** (top-up, low): rejected by the wash-sale guard (sold at a loss on 2026-11-23).
-- Avoided per Phase A: ANT, APP, MCD, MU, SKHY, AMD, XENE.
+- **MRVL top-up**: rejected. A take-profit sell already ran this cycle, so no same-cycle buy.
+- **V top-up**: rejected by the wash-sale guard (sold at a loss on 2026-11-23).
+- **KMX (new)**: rejected. The price gapped 5.67% above yesterday's close ($56.29 → $59.48) and is 17.2% above its 20-day average.
+- **MU (new)**: rejected by the thesis-stability check. The direction flipped from avoid on 12-16 to long on 12-17.
+- **Avoid (not processed)**: APP, ANT, MRNA, AMD, MCD, SKHY.
 
-## Orders
-None.
+## Orders placed
+- **SELL MRVL 0.051967 shares** (take-profit). Market order, filled at $173.305 (~$9.01, realized +$1.16).
 
-Account: total value $505.49, cash $458.50, 2 positions (MRVL, V).
+Account after the run: total value $507.20, cash $467.51, 2 positions (MRVL 0.155902 shares, V 0.029867 shares).
