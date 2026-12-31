@@ -1058,3 +1058,10 @@
 {"date": "2026-12-30", "timestamp": "16:32:55", "symbol": "TRP", "direction": "long", "conviction": "medium"}
 {"date": "2026-12-30", "timestamp": "16:32:55", "symbol": "FIGS", "direction": "avoid", "conviction": "low"}
 {"date": "2026-12-30", "timestamp": "16:32:55", "symbol": "BB", "direction": "long", "conviction": "low"}
+{"date": "2026-12-31", "timestamp": "16:32:44", "symbol": "ANT", "direction": "avoid", "conviction": "low"}
+{"date": "2026-12-31", "timestamp": "16:32:44", "symbol": "APP", "direction": "avoid", "conviction": "low"}
+{"date": "2026-12-31", "timestamp": "16:32:44", "symbol": "V", "direction": "long", "conviction": "medium"}
+{"date": "2026-12-31", "timestamp": "16:32:44", "symbol": "SKHY", "direction": "avoid", "conviction": "low"}
+{"date": "2026-12-31", "timestamp": "16:32:44", "symbol": "SPCX", "direction": "avoid", "conviction": "low"}
+{"date": "2026-12-31", "timestamp": "16:32:44", "symbol": "EQH", "direction": "avoid", "conviction": "low"}
+{"date": "2026-12-31", "timestamp": "16:32:44", "symbol": "CRBG", "direction": "avoid", "conviction": "low"}
